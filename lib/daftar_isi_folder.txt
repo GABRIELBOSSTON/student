@@ -1,0 +1,45 @@
+ Volume in drive D is New Volume
+ Volume Serial Number is 8459-57B3
+
+ Directory of D:\flutterstudent\lib
+
+12/23/2025  07:07 AM    <DIR>          .
+12/23/2025  05:44 AM    <DIR>          ..
+12/23/2025  07:07 AM                 0 daftar_isi_folder.txt
+12/23/2025  05:22 AM             2,996 firebase_options.dart
+12/23/2025  05:41 AM             1,809 main.dart
+12/23/2025  05:14 AM    <DIR>          screens
+12/23/2025  05:07 AM    <DIR>          services
+               3 File(s)          4,805 bytes
+
+ Directory of D:\flutterstudent\lib\screens
+
+12/23/2025  05:14 AM    <DIR>          .
+12/23/2025  07:07 AM    <DIR>          ..
+12/23/2025  05:24 AM             4,887 add_event_screen.dart
+12/23/2025  05:04 AM             9,203 add_task_screen.dart
+12/23/2025  05:04 AM             6,731 approve_events_screen.dart
+12/23/2025  05:46 AM            10,130 auth_screen.dart
+12/23/2025  05:05 AM             6,051 edit_event_screen.dart
+12/23/2025  06:01 AM             9,741 edit_profile_screen.dart
+12/23/2025  05:05 AM            10,071 edit_task_screen.dart
+12/23/2025  05:05 AM            20,932 event_charts_screen.dart
+12/23/2025  05:06 AM             6,729 request_event_screen.dart
+12/23/2025  05:06 AM             9,773 student_grades_screen.dart
+12/23/2025  07:03 AM            16,036 student_home_screen.dart
+12/23/2025  05:06 AM             5,846 student_profile_screen.dart
+12/23/2025  05:06 AM             5,665 submit_answer_screen.dart
+12/23/2025  07:03 AM            14,626 teacher_home_screen.dart
+12/23/2025  05:04 AM            13,367 teacher_submissions_screen.dart
+              15 File(s)        149,788 bytes
+
+ Directory of D:\flutterstudent\lib\services
+
+12/23/2025  05:07 AM    <DIR>          .
+12/23/2025  07:07 AM    <DIR>          ..
+12/23/2025  05:07 AM               679 auth_service.dart
+               1 File(s)            679 bytes
+
+     Total Files Listed:
+              19 File(s)        155,272 bytes
+               8 Dir(s)  104,383,172,608 bytes free

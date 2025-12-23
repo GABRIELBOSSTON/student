@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533281701286",
+    "project_id": "student-2cc32",
+    "storage_bucket": "student-2cc32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533281701286:android:7be0496cf573f3ae8d6367",
+        "android_client_info": {
+          "package_name": "com.example.flutterstudent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyWAqEWpQ9Gw38IyaH37WT1Rj7BxKwWJc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
